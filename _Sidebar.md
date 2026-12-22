@@ -1,0 +1,30 @@
+**[Home](Home)**
+
+**For musicians**
+- [User Guide](User-Guide)
+  - [New to this? Start here](New-to-this-Start-here)
+  - [Words you'll see](Words-youll-see)
+  - [What you need](What-you-need)
+  - [Install on a Mac](Install-on-a-Mac)
+  - [Install on Windows](Install-on-Windows)
+  - [Add it to your song](Add-it-to-your-song)
+  - [Your first ten minutes](Your-first-ten-minutes)
+  - [Save a version](Save-a-version)
+  - [Look back at old versions](Look-back-at-old-versions)
+  - [Back up a version](Back-up-a-version)
+  - [Take back one version (undo)](Take-back-one-version-undo)
+  - [Try an idea without risking your song (branches)](Try-an-idea-without-risking-your-song-branches)
+  - [Keep the idea (merge)](Keep-the-idea-merge)
+  - [When Live closes and reopens your song](When-Live-closes-and-reopens-your-song)
+  - [Good habits](Good-habits)
+  - [Problems and fixes](Problems-and-fixes)
+  - [Remove DAW Commit](Remove-DAW-Commit)
+- [FAQ](FAQ)
+
+**For developers**
+- [Architecture](Architecture)
+- [Building from Source](Building-from-Source)
+- [Testing](Testing)
+- [Releasing](Releasing)
+- [R3V Compatibility](R3V-Compatibility)
+- [Paying Down Tech Debt](Paying-Down-Tech-Debt)

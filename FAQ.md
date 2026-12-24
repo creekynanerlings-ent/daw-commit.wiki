@@ -12,6 +12,9 @@ No. Everything stays on your computer. The plug-in talks only to its own engine,
 ### Do I still need to press Save in Live?
 Yes. Live's Save writes your song to disk; a version is an extra snapshot you choose to keep. The plug-in only sees what Live has saved, so **save in Live first, then save a version**. See [Live's Save and a version are different things](New-to-this-Start-here#lives-save-and-a-version-are-different-things).
 
+### Does it work on my Mac?
+Yes, on Apple Silicon (M1 or later) and Intel Macs, with macOS 11 or later. It's the same installer for both: it picks the right engine for your Mac. Before 0.2.0 it worked on Apple Silicon only.
+
 ### Which Live do I need?
 Ableton Live 12 (Intro, Standard or Suite). Live 11 should also work. See [What you need](What-you-need).
 

@@ -1,5 +1,5 @@
 1. **Close Ableton Live** if it's open.
-2. **Double-click** `DAW Commit 0.1.0 Setup.exe`.
+2. **Double-click** `DAW Commit 0.2.0 Setup.exe`.
 3. If Windows shows **"Windows protected your PC"**, click **More info**, then
    **Run anyway**. (This appears because the installer isn't signed yet.)
 4. Click **Yes** if Windows asks whether to allow changes.

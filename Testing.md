@@ -32,5 +32,7 @@ To make the golden file again after the R3V submodule moves: `cd upstream/r3v &&
 `.github/workflows/ci.yml` runs on every push and pull request, on macOS and Windows:
 - the lint, type and test steps, with an **85% coverage floor**
 - the app page's checks, and that its committed build is current
-- the plug-in and both installers (`installers.yml`)
+- the plug-in and both installers (`installers.yml`); on the Mac, both engines, and the plug-in's tests and the VST3 validator again as Intel under Rosetta
 - the oracle tests against Go R3V
+
+The macOS jobs run on a self-hosted runner, the maintainer's own Mac (labels `self-hosted`, `macOS`, `ARM64`): GitHub's hosted Apple Silicon Macs stopped picking up jobs in December 2026. Pull requests from forks never get the macOS jobs, so strangers' code doesn't run there. The Mac job deletes its build afterwards, to save that Mac's disk.

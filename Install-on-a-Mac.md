@@ -1,5 +1,5 @@
 1. **Quit Ableton Live** if it's open.
-2. **Double-click** `DAW Commit 0.1.0.pkg`.
+2. **Double-click** `DAW Commit 0.2.0.pkg`.
 3. If your Mac says the installer **"can't be opened"** or is from an
    **"unidentified developer"**, that's expected for now. Do this:
    1. Click **Done** (or **OK**) on the warning.
